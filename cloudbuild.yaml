@@ -19,6 +19,7 @@ steps:
       - --region=${_REGION}
       - --platform=managed
       - --allow-unauthenticated
+      - --service-account=doscloud-runtime@$PROJECT_ID.iam.gserviceaccount.com
       - --port=8080
       - --memory=512Mi
       - --cpu=1
